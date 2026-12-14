@@ -1,51 +1,32 @@
-# Employment Contract Template Bangladesh — Easy CV BD | চাকরির চুক্তিপত্র ফরম্যাট
+# চাকরির চুক্তিপত্র ফরম্যাট — Employment Contract Template Bangladesh
 
-**Employment/job contract template and generator for Bangladesh employers and employees.** Create a job contract with the Easy CV BD legal generator — designation, salary, duties and terms — then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+নিয়োগের শর্ত মুখে মুখে থাকলে পরে বেতন, ছুটি বা দায়িত্ব নিয়ে ভুল বোঝাবুঝি হয়। Easy CV BD-এর **employment contract generator** দিয়ে নিয়োগকর্তা ও কর্মীর জন্য পদবি, বেতন, দায়িত্ব ও শর্তসহ একটি পরিষ্কার **চাকরির চুক্তিপত্র** তৈরি করে print করা যায় — ছোট ব্যবসা ও প্রতিষ্ঠানের জন্য বিশেষভাবে উপযোগী।
 
-**বাংলাদেশের নিয়োগকর্তা ও কর্মীদের জন্য চাকরির চুক্তিপত্র টেমপ্লেট ও জেনারেটর।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে পদবি, বেতন, দায়িত্ব ও শর্তসহ চাকরির চুক্তি তৈরি করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[চাকরির চুক্তিপত্র তৈরি করুন](https://easycvbd.com/legal/employment_contract_template.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## চুক্তিতে যা যা থাকে
 
-👉 https://easycvbd.com/legal/employment_contract_template.php
+- **পক্ষদ্বয়ের পরিচয়** — প্রতিষ্ঠান/নিয়োগকর্তা ও কর্মীর নাম-ঠিকানা
+- **পদবি ও দায়িত্ব** — কোন পদে, কী কাজের জন্য নিয়োগ
+- **বেতন ও সুবিধা** — মাসিক বেতন ও অন্যান্য প্রাপ্য স্পষ্টভাবে
+- **ছুটি ও কর্মঘণ্টা** — সাপ্তাহিক ছুটি, বার্ষিক ছুটি ও কাজের সময়
+- **সমাপ্তির শর্ত (termination)** — নোটিশ ও চাকরি শেষের নিয়ম
+- **স্বাক্ষর** — উভয় পক্ষের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator-এ নিয়োগকর্তা, কর্মী ও চাকরির শর্ত পূরণ করুন।
+2. বেতন ও শর্তাবলি যাচাই করে download/print করুন।
+3. উভয় পক্ষ স্বাক্ষর করে এক কপি করে সংরক্ষণ করুন।
 
-- Employment contract format for BD companies
-- Salary, duties, leave and termination terms
-- Fill-in generator, print-ready output
-- Mobile and computer friendly
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**ছোট ব্যবসার জন্য কি উপযোগী?**
+হ্যাঁ, দোকান, অফিস বা ছোট প্রতিষ্ঠানে নিয়োগের শর্ত আনুষ্ঠানিকভাবে লিখে রাখতে এটি কাজে লাগে।
 
-- BD কোম্পানির জন্য চাকরির চুক্তিপত্র ফরম্যাট
-- বেতন, দায়িত্ব, ছুটি ও সমাপ্তির শর্ত
-- পূরণযোগ্য জেনারেটর, প্রিন্ট-রেডি আউটপুট
-- মোবাইল ও কম্পিউটারে চলে
+**এটি কি আইনি পরামর্শ?**
+না, এটি প্রচলিত ফরম্যাটের খসড়া; বড় প্রতিষ্ঠান বা জটিল শর্তের ক্ষেত্রে আইনজীবীর পরামর্শ নিন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+---
 
-1. Open the live generator. / লাইভ জেনারেটর খুলুন।
-2. Enter employer, employee and job terms. / নিয়োগকর্তা, কর্মী ও চাকরির শর্ত দিন।
-3. Download/print and sign both parties. / ডাউনলোড/প্রিন্ট করে উভয় পক্ষ স্বাক্ষর করুন।
-
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-employment contract template bangladesh, job contract format bd, চাকরির চুক্তিপত্র ফরম্যাট, নিয়োগ চুক্তি, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Legal advice?** No, format guide only.
-**For small businesses?** Yes, formalize hiring terms clearly.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আইনি পরামর্শ কি?** না, শুধু ফরম্যাট গাইড।
-**ছোট ব্যবসার জন্য কি?** হ্যাঁ, নিয়োগের শর্ত পরিষ্কারভাবে আনুষ্ঠানিক করুন।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
